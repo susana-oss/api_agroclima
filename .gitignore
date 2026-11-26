@@ -1,0 +1,4 @@
+entorno_api/
+.env
+__pycache__/
+venv/
