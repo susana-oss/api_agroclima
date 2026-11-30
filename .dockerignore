@@ -1,7 +1,28 @@
+# Entornos virtuales de Python
 entorno_api/
 venv/
+.venv/
+
+# Variables de entorno y archivos sensibles
 .env
+.env.*
+
+# Control de versiones
 .git
+
+# Archivos temporales de Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Archivos de configuracion del editor
+.vscode/
+.idea/
+
+# Archivos temporales del sistema operativo
 .DS_Store
+Thumbs.db
+
+# Archivos de registro
+*.log
