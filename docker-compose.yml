@@ -1,12 +1,25 @@
+# Version del formato Docker Compose
 version: '3.8'
 
 services:
+
+  # Definicion del microservicio AgroClima
   api_agroclima:
+
+    # Construccion de la imagen mediante Dockerfile
     build: .
+
+    # Nombre del contenedor
     container_name: contenedor_agroclima
+
+    # Politica de reinicio automatico
     restart: always
+
+    # Mapeo del puerto local y del contenedor
     ports:
       - "5000:5000"
+
+    # Variables de entorno para la ejecucion local
     environment:
       - NOMBRE_EMPRESA=AgroClima Lambayeque Dockerizado
       - MODO_SISTEMA=PRODUCCION_CONTENEDOR
